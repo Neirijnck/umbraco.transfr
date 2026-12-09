@@ -16,6 +16,10 @@
   "Tags": [ "content", "media", "compare", "diff", "sync", "deployment", "environments", "content transfer", "migration" ],
   "Screenshots": [
     {
+      "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/transfer.gif",
+      "Caption": "A copy from start to finish: compare, tick a new page, dry run (its image comes along), transfer"
+    },
+    {
       "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/compare.png",
       "Caption": "Compare this environment's content tree with a remote's, with every difference marked"
     },
