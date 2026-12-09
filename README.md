@@ -11,6 +11,8 @@ Content compare for Umbraco 17 and 18: compare the content and media trees of tw
 - Versions: the major version follows Umbraco's, so Transfr 18.x is for Umbraco 18 and 17.x for Umbraco 17 (1.0.x were the first releases for Umbraco 17). Changes per version: [CHANGELOG.md](https://github.com/Neirijnck/umbraco.transfr/blob/master/CHANGELOG.md)
 - Licence: MIT
 
+![A copy from start to finish: compare the trees, tick a new page, dry run (its image comes along), transfer, and the page sits in the same place on both sides](https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/transfer.gif)
+
 ## What it does
 
 Install it on the environment you work in (typically your own machine or a staging site): it compares that environment with a remote, and copies to the remote or from it. The remote needs nothing installed: Transfr talks to it through its own Management API, as an API user you create there.
