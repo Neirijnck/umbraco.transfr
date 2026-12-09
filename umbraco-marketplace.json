@@ -12,7 +12,8 @@
   "PackageType": "Package",
   "DocumentationUrl": "https://github.com/Neirijnck/umbraco.transfr/blob/master/README.md",
   "IssueTrackerUrl": "https://github.com/Neirijnck/umbraco.transfr/issues",
-  "Tags": [ "content", "compare", "diff", "sync", "deployment" ],
+  "DiscussionForumUrl": "https://github.com/Neirijnck/umbraco.transfr/discussions",
+  "Tags": [ "content", "media", "compare", "diff", "sync", "deployment", "environments", "content transfer", "migration" ],
   "Screenshots": [
     {
       "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/compare.png",
@@ -24,7 +25,7 @@
     },
     {
       "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/history.png",
-      "Caption": "Every transfer to a remote: when, by whom and which nodes it created or updated"
+      "Caption": "Every transfer between this environment and a remote, either way: when, by whom and which nodes and media items it created or updated"
     }
   ]
 }
