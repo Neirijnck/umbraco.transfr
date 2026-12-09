@@ -24,6 +24,14 @@
       "Caption": "One node on both sides, property by property and block by block, with the changed words marked"
     },
     {
+      "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/media.png",
+      "Caption": "The media trees side by side, with a changed image and an image only here ticked for a copy"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/pull.png",
+      "Caption": "Copying the other way: a page that is only on the remote ticked in the remote's tree, ready for a dry run"
+    },
+    {
       "ImageUrl": "https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/history.png",
       "Caption": "Every transfer between this environment and a remote, either way: when, by whom and which nodes and media items it created or updated"
     }

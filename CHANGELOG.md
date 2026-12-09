@@ -4,6 +4,10 @@ From 17.0.0 on, Transfr's major version is the Umbraco major it supports: 17.x f
 
 ## [Unreleased]
 
+### Changed
+
+- The README shows screenshots of the Media view and of copying from a remote.
+
 ## [17.3.1] - 2026-10-28
 
 ### Added

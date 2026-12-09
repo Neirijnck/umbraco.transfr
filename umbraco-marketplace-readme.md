@@ -105,6 +105,9 @@ This environment's content tree next to a remote's, compared by key one level at
 
 - A node whose document type is missing or different on the other side is greyed out with the reason.
 - Choose which way to copy above the trees: **To** the remote, or **From** the remote to this environment (shown where copying from a remote is allowed). Tick nodes in the tree you copy from, each on its own or with everything below it. The selection holds the media picked in the Media view too, stays in view while you scroll, and is kept per browser tab, remote and direction until a transfer completes.
+
+  ![Copying from the remote: From chosen above the trees, a page that is only on the remote ticked in the remote's tree, and the dry run ready to copy it here](https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/pull.png)
+
 - To copy only some fields of a node, either way, tick the names and properties that differ in its diff and add them to the selection. A block list or grid is one field. Only those fields are written; everything else on the side being written to stays as it is. They are published only where both sides are published without unpublished changes, so nobody's draft goes live; otherwise they are saved as a draft there. A node ticked whole in the tree is copied whole.
 - **Dry run** shows per node what the copy would do: create, update, leave unchanged, skip as a conflict (with who last changed it on the side being written to, and when), or refuse with the reason; which cultures it would publish, and when and by whom it was last copied, either way. The media a node uses get rows of their own: created with their folders when the side being written to lacks them, updated when they changed, skipped as a conflict when they changed there. A missing parent or linked page can be added to the selection from there. A dry run reads both sides and changes nothing.
 - Tick **Overwrite** on a conflict to replace that version anyway, and choose **Transfer** to carry out exactly that dry run. The report shows per node what happened.
@@ -112,6 +115,8 @@ This environment's content tree next to a remote's, compared by key one level at
 ### Media
 
 This environment's media tree next to the remote's, compared the same way: media items on one side only, in another folder, or changed (their file, focal point, crops or other values) are marked, and **Compare everything** compares the whole tree at once. Tick media items in the tree you copy from, a folder on its own or with everything below it, to copy them without a node that uses them: they join the same selection as the nodes, and one dry run covers both. Clicking a media item that is on both sides shows it on both sides: its values, and its file (an image shown, any other file as a link).
+
+![The Media view: this environment's media tree next to the remote's, with a changed image and an image only here, ticked for a copy](https://raw.githubusercontent.com/Neirijnck/umbraco.transfr/master/assets/screenshots/media.png)
 
 ### History
 
